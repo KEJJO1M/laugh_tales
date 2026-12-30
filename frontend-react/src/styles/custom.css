@@ -1,0 +1,67 @@
+/* =========================================================
+   Laugh Tales Custom Animations
+   TIP: Change the seconds (s) below if you want the logo
+   to draw slower or faster!
+   ========================================================= */
+
+@keyframes drawLine {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Post-logo page reveal animation */
+@keyframes pageReveal {
+  from { opacity: 0; transform: translateY(18px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Scroll-triggered animation when reaching the jokes/stories grid */
+@keyframes storyPopIn {
+  from { opacity: 0; transform: translateY(28px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Blinking cursor for the animated typing quote */
+@keyframes cursorBlink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Gentle floating motion on the Home laughing photo */
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Logo drawing speed — INCREASE these numbers to make it slower */
+.mj-draw-hex {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawLine 0.45s ease-out forwards;   /* <-- Hexagon draw time */
+}
+
+.mj-draw-m {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawLine 0.35s ease-out 0.25s forwards; /* <-- Letter M time */
+}
+
+.mj-draw-j {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawLine 0.35s ease-out 0.45s forwards; /* <-- Letter J time */
+}
+
+/* Animation helper classes */
+.animate-fade-in { animation: pageReveal 0.65s ease-out both; }
+.animate-story-in { animation: storyPopIn 0.55s ease-out both; }
+.animate-float { animation: gentleFloat 4.5s ease-in-out infinite; }
+.typing-cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  margin-left: 4px;
+  vertical-align: middle;
+  background: currentColor;
+  animation: cursorBlink 0.75s infinite;
+}
