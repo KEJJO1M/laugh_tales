@@ -1,0 +1,58 @@
+/* Clean Black (Night) & White (Light) styling for the Vue Studio */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.studio {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: #ffffff;
+  color: #000000;
+  transition: background 0.25s, color 0.25s;
+}
+.studio.dark {
+  background: #000000;
+  color: #ffffff;
+}
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 0.65rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #777;
+  background: transparent;
+  color: inherit;
+}
+button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 600;
+}
+.card {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #555;
+}
+footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}

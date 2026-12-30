@@ -1,0 +1,16 @@
+# Ignore installed JavaScript packages
+node_modules/
+dist/
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ignore secret environment files (never push passwords to GitHub)
+.env
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
