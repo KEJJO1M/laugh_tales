@@ -1,13 +1,13 @@
-# 😂 Laugh Tales
+#  Laugh Tales
 
 
-## 🌟 Overview
+##  Overview
 
 **Laugh Tales** is a web-based entertainment platform designed to bring fun, laughter, and creativity together in one place. It provides users with an enjoyable digital space to explore funny stories, jokes, memes, and humorous content.
 
 Built using modern web technologies, Laugh Tales aims to create an engaging and user-friendly experience where entertainment lovers can discover, enjoy, and share humorous content. The platform focuses on making everyday digital experiences more entertaining while providing a space for creativity, humor, and community engagement.
 
-🚀 **Laugh Tales – Where Every Story Brings a Smile!**
+ **Laugh Tales – Where Every Story Brings a Smile!**
 
 ## ✨ Key Features
 
@@ -21,7 +21,7 @@ Built using modern web technologies, Laugh Tales aims to create an engaging and 
 - 📱 **Responsive Design**: Provide an enjoyable experience across desktop, tablet, and mobile devices.
 - 🎨 **Modern User Interface**: Deliver an attractive and user-friendly entertainment experience.
 
-## 🛠️ Technologies & Tech Stack
+##  Technologies & Tech Stack
 
 ### Frontend
 - HTML
@@ -39,7 +39,7 @@ Built using modern web technologies, Laugh Tales aims to create an engaging and 
 ### Database
 - PostgreSQL
 
-## 🎯 Project Goals
+##  Project Goals
 
 - Create an enjoyable online entertainment experience.
 - Bring funny stories, jokes, and memes together in one platform.
@@ -47,7 +47,7 @@ Built using modern web technologies, Laugh Tales aims to create an engaging and 
 - Build a responsive and accessible entertainment platform.
 - Explore modern frontend and backend development technologies.
 
-## 🚀 Project Status
+##  Project Status
 
 **Status:** Completed ✅
 
