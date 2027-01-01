@@ -9,17 +9,17 @@ Built using modern web technologies, Laugh Tales aims to create an engaging and 
 
  **Laugh Tales – Where Every Story Brings a Smile!**
 
-## ✨ Key Features
+##  Key Features
 
-- 😂 **Funny Stories**: Explore entertaining and humorous stories.
-- 🤣 **Jokes Collection**: Discover jokes across different categories.
-- 🖼️ **Memes & Funny Images**: Enjoy humorous pictures and meme content.
-- 🔍 **Search Functionality**: Find funny stories, jokes, and other content.
-- 📂 **Content Categories**: Organize entertainment content into different categories.
-- ❤️ **User Engagement**: Interact with entertaining content through available engagement features.
-- 📝 **Content Management**: Create, edit, and manage entertainment content.
-- 📱 **Responsive Design**: Provide an enjoyable experience across desktop, tablet, and mobile devices.
-- 🎨 **Modern User Interface**: Deliver an attractive and user-friendly entertainment experience.
+-  **Funny Stories**: Explore entertaining and humorous stories.
+-  **Jokes Collection**: Discover jokes across different categories.
+-  **Memes & Funny Images**: Enjoy humorous pictures and meme content.
+-  **Search Functionality**: Find funny stories, jokes, and other content.
+-  **Content Categories**: Organize entertainment content into different categories.
+-  **User Engagement**: Interact with entertaining content through available engagement features.
+-  **Content Management**: Create, edit, and manage entertainment content.
+-  **Responsive Design**: Provide an enjoyable experience across desktop, tablet, and mobile devices.
+-  **Modern User Interface**: Deliver an attractive and user-friendly entertainment experience.
 
 ##  Technologies & Tech Stack
 
@@ -53,4 +53,4 @@ Built using modern web technologies, Laugh Tales aims to create an engaging and 
 
 ---
 
-🌍 **Laugh Tales – Explore, Enjoy, and Share the Laughter!** 😂
+ **Laugh Tales – Explore, Enjoy, and Share the Laughter!** 
